@@ -165,7 +165,7 @@ class Tooltipper {
     }
 
     getLocalImageLinks() {
-        return Array.from(document.querySelectorAll('#content a')).filter((link) => {
+        return Array.from(document.querySelectorAll('#content a:not(:has(img))')).filter((link) => {
             const imgs = ['gif', 'jpg', 'jpeg', 'mp4', 'png', 'webp'];
             const ext  = link.href.split('.').pop();
 
