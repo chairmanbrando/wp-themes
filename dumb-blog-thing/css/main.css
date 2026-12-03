@@ -450,7 +450,7 @@ p.note {
 }
 
 #announcement {
-    background-color: var(--bgMain);
+    background-color: #111;
     border-bottom: 3px solid var(--fgMain);
     padding: 0.5rem 1rem;
     text-align: center;
