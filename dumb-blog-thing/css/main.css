@@ -176,7 +176,7 @@ p.note {
 }
 
 #wpadminbar {
-    border-bottom: 1px solid var(--fgMain);
+    /* border-bottom: 1px solid var(--fgMain); */
 }
 
 #page {
@@ -450,7 +450,7 @@ p.note {
 }
 
 #announcement {
-    background-color: #111;
+    background-color: var(--bgMain);
     border-bottom: 3px solid var(--fgMain);
     padding: 0.5rem 1rem;
     text-align: center;
@@ -474,6 +474,10 @@ p.note {
     @media (min-width: 1337px) {
         max-width: 35%;
     }
+}
+
+.site-branding {
+    margin-top: 0;
 
     .site-title {
         background-color: var(--fgMain);
@@ -494,6 +498,7 @@ p.note {
             height: 100%;
             left: 0;
             mix-blend-mode: difference;
+            opacity: 0;
             position: absolute;
             top: 0;
             width: 100%;
