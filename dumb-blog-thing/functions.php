@@ -238,6 +238,15 @@ add_filter('comment_form_field_comment', function ($field) {
     return str_replace('<textarea', "<textarea {$placeholder}", $field);
 });
 
+// Body massage? No, probably just classes.
+add_filter('body_class', function ($classes) {
+    if (get_field('unified_nav', 'option')) {
+        $classes[] = 'unified-nav';
+    }
+
+    return $classes;
+});
+
 // Add announcement bar if it has content.
 add_action('get_template_part', function ($slug) {
     if ($slug !== 'template-parts/header/site-header') return;
