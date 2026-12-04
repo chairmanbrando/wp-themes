@@ -18,7 +18,9 @@
     --lineHeight:    1.6;
     --letterSpacing: normal;
 
-    --global--color-primary: #f7f7fd;
+    --global--color-primary:         #e3e3f8;
+    --global--color-primary--bright: #f7f7fd;
+    --global--color-primary--bold:   #c4c4ff;
 }
 
 body {
@@ -431,6 +433,11 @@ p.note {
             scrollbar-width: thin;
         }
 
+        code[class*="language-"],
+        pre[class*="language-"] {
+            color: var(--global--color-primary--bold);
+        }
+
         &:has(.alignmid) {
             max-width: 96ch;
         }
@@ -653,6 +660,12 @@ p.note {
     h3 {
         font-size: 1.15rem;
         text-transform: uppercase;
+    }
+
+    :is(p, ul, ol, td) {
+        em, strong {
+            color: var(--global--color-primary--bold);
+        }
     }
 }
 
